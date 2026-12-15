@@ -1,0 +1,6 @@
+02_PTYield122019_MAJ_exp1_Installation.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 10727 bytes.
+03_PTYield122019_MAJ_exp2_data.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 22198 bytes.
+01_PTYield122019_MAJ_exp1_data.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 23006 bytes.
+06_Data_dictionary.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 12093 bytes.
+05_Material_list.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 11234 bytes.
+04_PTYield122019_MAJ_exp2_Installation.xlsx (application/vnd.openxmlformats-officedocument.spreadsheetml.sheet) 41446 bytes.
